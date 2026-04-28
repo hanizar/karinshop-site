@@ -1,7 +1,14 @@
 from django.db import models
 from django_jalali.db import models as jmodels
 
-# Create your models here.
+""" utilize jmodels.jDateTimeField for show persian time
+in blog's card and admin panel
+
+for this you should to using from django_jalali.db
+import models as jmodels in model blog file and write
+'django_jalali' in installapp in setting file """
+
+#  Create your models here.
 
 
 class Post(models.Model):

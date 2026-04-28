@@ -39,7 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'projectApp.apps.ProjectappConfig',
     'blog',
-    'django_jalali'
+    'django_jalali' #for persian calender in blog and admin panel
 ]
 
 MIDDLEWARE = [
