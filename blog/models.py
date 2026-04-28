@@ -1,4 +1,5 @@
 from django.db import models
+from django_jalali.db import models as jmodels
 
 # Create your models here.
 
@@ -12,8 +13,8 @@ class Post(models.Model):
     # category
     count_views = models.IntegerField(default=0)
     status = models.BooleanField(default=False)
-    published_date = models.DateTimeField(null=True)
-    created_date = models.DateTimeField(auto_now_add=True)
+    published_date = jmodels.jDateTimeField(null=True, blank=True)
+    created_date = jmodels.jDateTimeField(auto_now_add=True)
     updated_date = models.DateTimeField(auto_now=True)
 
     # when u wanna general option use for all model

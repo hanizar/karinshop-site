@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'projectApp.apps.ProjectappConfig',
     'blog',
+    'django_jalali'
 ]
 
 MIDDLEWARE = [
