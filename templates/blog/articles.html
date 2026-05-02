@@ -377,7 +377,7 @@
                  {% for post in posts %}
                 <div class="group article-box">
                     <div class="relative overflow-hidden rounded-lg">
-                        <img src="{% static './images/articles/1.webp' %}" class="article-box_img" alt="" />
+                        <img src="{{post.image.url}}" class="article-box_img" alt="" />
                         <div
                             class="absolute opacity-0 left-0 top-0 bottom-0 right-0 bg-black/60 flex items-center justify-center group-hover:opacity-100 duration-300 transition-all rounded-bl-3xl rounded-tr-3xl">
                             <a href="{% url 'blog:single' pid=post.id %}"

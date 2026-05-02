@@ -1,5 +1,6 @@
 from django.db import models
 from django_jalali.db import models as jmodels
+from django.contrib.auth.models import User
 
 """ utilize jmodels.jDateTimeField for show persian time
 in blog's card and admin panel
@@ -12,8 +13,8 @@ import models as jmodels in model blog file and write
 
 
 class Post(models.Model):
-    # image
-    # author
+    image = models.ImageField(upload_to= 'blog/', default='blog/default.webp')
+    author = models.ForeignKey(User, on_delete=models.SET_NULL, null=True)
     title = models.CharField(max_length=255)
     content = models.TextField()
     # tag
@@ -28,8 +29,7 @@ class Post(models.Model):
     class Meta:
         ordering = ['-created_date']
         verbose_name = 'one post'
-        verbose_name_plural = 'posts'
-    
+        verbose_name_plural = 'posts' 
 
     def __str__(self):
         return self.title
